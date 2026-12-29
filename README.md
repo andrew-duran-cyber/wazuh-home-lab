@@ -10,7 +10,7 @@ A hands-on cybersecurity lab designed to practice security monitoring, endpoint 
 
   Host OS----------------Windows 11
   
-  SIEM--------------------Wazuh 4.14.11
+  SIEM-------------------Wazuh 4.14.11
   
   SIEM Server------------Ubuntu 24.04
   
