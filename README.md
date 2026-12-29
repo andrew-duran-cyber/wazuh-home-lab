@@ -8,19 +8,19 @@ A hands-on cybersecurity lab designed to practice security monitoring, endpoint 
 
 | Component |           | Configuration |
 
-  Host OS                 Windows 11
+  Host OS-----------------Windows 11
   
-  SIEM                    Wazuh 4.14.11
+  SIEM--------------------Wazuh 4.14.11
   
-  SIEM Server             Ubuntu 24.04
+  SIEM Server-------------Ubuntu 24.04
   
-  Virtualization          Oracle VirtualBox
+  Virtualization----------Oracle VirtualBox
   
-  Endpoint                Windows 11
+  Endpoint----------------Windows 11
   
-  Endpoint Telemetry      Sysmon
+  Endpoint Telemetry------Sysmon
   
-  Log Collection          Windows Event Channels
+  Log Collection----------Windows Event Channels
   
 
   Implemented Security Capabilities
