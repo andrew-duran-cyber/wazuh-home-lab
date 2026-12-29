@@ -17,28 +17,28 @@ A hands-on cybersecurity lab designed to practice security monitoring, endpoint 
   Log Collection          Windows Event Channels 
 
   Implemented Security Capabilities
-
-  1. Wazuh Deployment
+  
+1. Wazuh Deployment
 - Installed and configured Wazuh.
 - Configured Wazuh manager and dashboard.
 - Established Windows endpoint connectivity.
 
-  2. Windows Endpoint Monitoring
+2. Windows Endpoint Monitoring
 - Deployed Wazuh Windows agent.
 - Configured Windows Security and Application event collection.
 - Integrated Sysmon telemetry.
 
-  3. Custom PowerShell Detection
+3. Custom PowerShell Detection
 - Created custom detection rules.
 - Monitored suspicious PowerShell download activity.
 - Developed high-confidence download and execution detection.
 
-  4. File Integrity Monitoring
+4. File Integrity Monitoring
 - Configured monitoring of sensitive Windows directories.
 - Detected file modifications.
 - Analyzed file hashes and integrity events.
 
-  5. Windows NTFS Auditing
+5. Windows NTFS Auditing
 - Configured Windows File System auditing.
 - Implemented NTFS auditing through SACL permissions.
 - Created custom Wazuh rules for monitored folder access.
