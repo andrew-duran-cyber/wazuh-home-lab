@@ -6,7 +6,7 @@ A hands-on cybersecurity lab designed to practice security monitoring, endpoint 
 
   Lab Environment
 
-| Component |            | Configuration |
+| Component | ----- | Configuration |
 
   Host OS-----------------Windows 11
   
