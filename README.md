@@ -8,7 +8,7 @@ A hands-on cybersecurity lab designed to practice security monitoring, endpoint 
 
 | Component | ----- | Configuration |
 
-  Host OS----------------Windows 11
+  Host OS: Windows 11
   
   SIEM-------------------Wazuh 4.14.11
   
