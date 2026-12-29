@@ -54,15 +54,15 @@ A hands-on cybersecurity lab designed to practice security monitoring, endpoint 
 
 | Rule ID |     | Detection |
 
-  100100: File integrity monitoring 
+      100100: File integrity monitoring 
   
-  100103: Suspicious PowerShell downloads 
+      100103: Suspicious PowerShell downloads 
   
-  100104: PowerShell download and execution 
+      100104: PowerShell download and execution 
   
-  100105: NTFS audited folder access 
+      100105: NTFS audited folder access 
   
-  100106: Sensitive TAX folder access 
+      100106: Sensitive TAX folder access 
 
   Future Improvements
   
