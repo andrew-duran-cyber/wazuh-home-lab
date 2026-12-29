@@ -18,9 +18,9 @@ A hands-on cybersecurity lab designed to practice security monitoring, endpoint 
   
   Endpoint----------------Windows 11
   
-  Endpoint Telemetry---------Sysmon
+  Endpoint Telemetry-----Sysmon
   
-  Log Collection-------Windows Event Channels
+  Log Collection----------Windows Event Channels
   
 
   Implemented Security Capabilities
